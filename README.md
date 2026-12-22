@@ -26,7 +26,7 @@ With a confidence gate at 0.95 the model answers 90% of glyphs on its own at 99.
 
 ![Per-class F1](figures/fig2_per_class_f1.png)
 
-The rare signs are the weak ones: every sign with F1 below 0.8 has fewer than 20 training glyphs. More photographs, not a bigger network, is what would move the number.
+The rare signs are the weak ones: every sign with F1 below 0.8 has fewer than 30 training glyphs (at most 38 images in the whole data set). More photographs, not a bigger network, is what would move the number.
 
 ## The two training runs, because the first one failed
 
